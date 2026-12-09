@@ -43,7 +43,8 @@ SQL projects focused on data extraction, transformation, analysis, and solving b
 
 | **Project**            | **Description**                                                                                                                                                                                                                         |
 | ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **E-Commerce Company** | End-to-end e-commerce data analysis using customer, product, order, and order-detail data. The project uses SQL concepts including joins, CTEs, subqueries, window functions, aggregations, and indexing to generate business insights. |
+| **E-Commerce Company Case Study** | End-to-end e-commerce data analysis using customer, product, order, and order-detail data. The project uses SQL concepts including joins, CTEs, subqueries, window functions, aggregations, and indexing to generate business insights. |
+| **Bike Sharing Service Case Study** | SQL-based analysis of bike-sharing service data to explore rental patterns, customer behaviour, ride duration, and usage trends. The project applies SQL queries, aggregations, joins, and data analysis techniques to answer business questions and generate actionable insights. |
 
 ### 🐍 Python
 
@@ -52,6 +53,7 @@ Python-based data analytics projects focused on data cleaning, exploratory data 
 | **Project**          | **Description**                                                                                                                                                                |
 | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | **COVID-19 Dataset** | Exploratory analysis of COVID-19 data using Python to analyze confirmed cases, deaths, recoveries, trends, and other key metrics using Pandas, NumPy, Matplotlib, and Seaborn. |
+| **PhonePe Case Study** | Analysis of PhonePe transaction data to identify digital payment trends, transaction patterns, and user activity across different regions using Python. |
 
 ### 🛠️ Tools & Technologies
 
