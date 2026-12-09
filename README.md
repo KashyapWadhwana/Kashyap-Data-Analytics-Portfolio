@@ -45,6 +45,7 @@ SQL projects focused on data extraction, transformation, analysis, and solving b
 | ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **E-Commerce Company Case Study** | End-to-end e-commerce data analysis using customer, product, order, and order-detail data. The project uses SQL concepts including joins, CTEs, subqueries, window functions, aggregations, and indexing to generate business insights. |
 | **Bike Sharing Service Case Study** | SQL-based analysis of bike-sharing service data to explore rental patterns, customer behaviour, ride duration, and usage trends. The project applies SQL queries, aggregations, joins, and data analysis techniques to answer business questions and generate actionable insights. |
+| **Retail Analytics** | SQL-based retail analytics to evaluate product sales performance, segment customers by purchasing behaviour, and analyse repeat purchases to improve inventory management and customer retention. |
 
 ### 🐍 Python
 
